@@ -247,4 +247,11 @@ Action Items for the Next Sprint
 
 Conclusion
 
+
 Agile helps software development teams organize their work, communicate effectively, and respond to changing requirements. Through this mock E-commerce Sprint, the team practiced writing user stories, prioritizing requirements, estimating tasks, assigning responsibilities, and tracking progress using a Kanban-style board.
+
+Trello Board
+
+The team used Trello to organize and track the tasks of the e-commerce project.
+
+Trello Board Link: [https://trello.com/b/1vNC1UeI/e-commerce-agile-sprint]
