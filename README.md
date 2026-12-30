@@ -1,290 +1,240 @@
-# Introduction to Software Engineering and Computing Lab
-###part1
-## About This Repository
-This repository contains my individual lab exercises
-for the Introduction to Software Engineering and Computing course.
+Introduction to Software Engineering and Computing Lab
 
-## Lab Sections
-1. Version Control Systems – Git and GitHub
-2. Software Engineering Tools and SDLC
-3. Agile Methodology
-
-## Objectives
-- Understand version control using Git.
-- Practice repository management and collaboration.
-- Create basic UML diagrams.
-- Understand code editors and linters.
-- Practice Agile planning and user stories.
-
-## Student Information
-Name: Alexander Tesfaye Ayele
-
+Student Name: Alexander Tesfaye Ayele
 Course: Introduction to Software Engineering and Computing
-## My Learning Progress
-I am beginning my practical work with GitHub.
-I will document my progress as I complete each lab section.
+Work Type: Individual Lab Work
 
-###part2
-Code Editors and Linters
+1. Version Control Systems (Git and GitHub)
 
-1. Introduction to Code Editors
+Objective
 
-A code editor is a software application used by programmers to write, edit, and manage source code. Modern code editors make programming easier, faster, and more organized.
+To understand Git and GitHub, create repositories, track changes, and practice collaboration using branches and pull requests.
 
-Examples include Visual Studio Code (VS Code) and Sublime Text.
+Activities Completed
 
-Important features of modern code editors:
+- Configured Git username and email.
+- Created a local Git repository.
+- Created a README file, staged changes, and committed them.
+- Created a GitHub repository and connected it to the local repository.
+- Pushed changes to GitHub.
+- Practiced branches, pull requests, merging, and pulling updates.
+- Studied merge conflict identification and resolution.
 
-- Syntax Highlighting: Displays different parts of code in different colors to make it easier to read.
-- Auto-completion: Suggests code while the programmer is typing.
-- Extensions: Adds extra features such as linting, debugging, and Git integration.
-- Debugging: Helps programmers find and correct errors in their programs.
+Important Git Commands
 
-2. Setting Up Linters
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
+git init
+git status
+git add .
+git commit -m "Initial commit"
+git remote add origin REPOSITORY_URL
+git push -u origin main
+git checkout -b feature-branch
+git push origin feature-branch
+git pull origin main
+git merge feature-branch
 
-A linter is a tool that analyzes source code to identify possible errors, bugs, and coding-style problems. Linters help programmers write cleaner and more consistent code.
+2. Software Engineering Tools and SDLC
+
+2.1 SDLC Overview
+
+The Software Development Life Cycle (SDLC) describes the main stages of developing software:
+
+1. Planning
+2. Requirements Analysis
+3. System Design
+4. Implementation
+5. Testing
+6. Deployment
+7. Maintenance
+
+Sample Project: Library Management System
+
+Purpose: To help a library manage books and member activities.
+
+Main Requirements:
+
+- Members can search for books.
+- Members can borrow and return books.
+- Librarians can add books.
+- The system keeps track of available books.
+
+2.2 UML Diagrams
+
+Use Case Diagram – Library Management System
+
+Actors: Librarian and Member.
+Use cases: Borrow Book, Return Book, Search Catalog, and Add Book.
+
+"Use Case Diagram" (01_Library_Use_Case_Diagram.png)
+
+Class Diagram – To-Do List Application
+
+Classes: User and Task.
+
+- User: id, name, email; addTask(), removeTask().
+- Task: id, description, isCompleted; markComplete().
+
+"Class Diagram" (02_Todo_List_Class_Diagram.png)
+
+Activity Diagram – User Login Process
+
+The diagram shows entering credentials, validating them, and either accessing the dashboard or displaying an error.
+
+"Activity Diagram" (03_User_Login_Activity_Diagram.png)
+
+2.3 Code Editors and Linters
+
+Code editors studied:
+
+- Visual Studio Code
+- Sublime Text
+
+Important features: syntax highlighting, auto-completion, and extensions for debugging, linting, and version control.
 
 Examples of linters:
 
-Linter| Programming Language
+- ESLint – JavaScript
+- Pylint – Python
+- Checkstyle – Java
 
-ESLint| JavaScript
-Pylint| Python
-Checkstyle| Java
+2.4 ESLint Exercise
 
-3. JavaScript Linter Example
+Installation:
 
-The following example shows poorly formatted JavaScript code:
+npm install eslint --save-dev
+
+Initialization:
+
+npx eslint --init
+
+Example of poorly written code:
 
 function sayhello(name){
 console.log("hello"+ name)
 }
 
-Improved version:
+Improved code:
 
 function sayHello(name) {
     console.log("Hello, " + name);
 }
 
-The improved version uses a clearer function name, consistent indentation, proper spacing, and a semicolon.
-
-4. ESLint Commands
-
-The following commands are used to install and run ESLint in a JavaScript project:
-
-npm install eslint --save-dev
-
-Installs ESLint as a development dependency.
-
-npx eslint --init
-
-Starts the ESLint configuration process.
+Run ESLint:
 
 npx eslint yourfile.js --fix
 
-Checks the specified JavaScript file and automatically fixes some problems that ESLint can safely correct.
+"Code Editors and Linters" (04_Code_Editors_and_Linters.png)
+
+3. Introduction to Agile Methodology
+
+3.1 Agile Principles and Frameworks
+
+Agile emphasizes:
+
+- Individuals and interactions.
+- Working software.
+- Customer collaboration.
+- Responding to change.
+
+Frameworks studied: Scrum, Kanban, and SAFe.
+
+Scrum Roles: Product Owner, Scrum Master, and Development Team.
+
+Scrum Events: Sprint Planning, Daily Stand-up, Sprint Review, and Sprint Retrospective.
+
+3.2 Mock Agile Sprint
+
+Project: Simple E-commerce Website
+
+Main features:
+
+- User registration and login.
+- Product listing and search.
+- Shopping cart.
+- Order placement and confirmation.
+
+3.3 User Stories
+
+1. As a customer, I want to create an account so that I can save my preferences.
+2. As a customer, I want to log in so that I can access my account.
+3. As a customer, I want to view products so that I can choose what to buy.
+4. As a customer, I want to search for products so that I can find items quickly.
+5. As a customer, I want to view product details so that I can make informed decisions.
+6. As a customer, I want to add items to my cart so that I can review my purchases.
+7. As a customer, I want to place an order and receive confirmation so that I know my purchase was successful.
+
+3.4 Sprint Planning
+
+User stories were prioritized, divided into smaller tasks, estimated, and organized for the Sprint.
+
+Example Tasks:
+
+- Design registration page.
+- Create login page.
+- Prepare product listing.
+- Add product search.
+- Design product details page.
+- Implement shopping cart.
+- Prepare order confirmation page.
+
+3.5 Trello Board
+
+Board Name: E-commerce Agile Sprint
+Board Link: https://trello.com/b/1vNC1UeI/e-commerce-agile-sprint
+
+The board contains four lists:
+
+- Backlog
+- To Do
+- In Progress
+- Done
+
+Tasks are represented as cards and moved between lists to track progress.
+
+"Agile Sprint Board" (05_Agile_Sprint_Board_Example.png)
+
+3.6 Sprint Review and Challenges
+
+The Sprint Review presents the prioritized user stories, task breakdown, and Trello board.
+
+Challenges Faced During Sprint Planning:
+
+- Prioritizing the most important user stories.
+- Estimating the time required for each task.
+- Dividing responsibilities and organizing tasks.
+- Understanding how to track tasks using Trello.
+
+3.7 Sprint Retrospective
+
+What Went Well?
+
+- User stories helped organize requirements.
+- Tasks were divided into smaller activities.
+- Trello helped visualize the work.
+
+What Could Be Improved?
+
+- Improve time estimation.
+- Communicate responsibilities more clearly.
+- Update the task board regularly.
+
+Action Items:
+
+- Improve teamwork and communication.
+- Plan tasks more carefully.
+- Track progress regularly.
 
 Conclusion
 
-Code editors and linters are important software development tools. Code editors help programmers write and manage code, while linters help identify problems and maintain coding standards. Using both tools improves code readability, consistency, and quality.
-
-Practical note: The commands and code examples are prepared for this lab. ESLint installation and execution must still be tested on a computer.
-Part 3: Introduction to Agile Methodology
-
-1. Introduction to Agile
-
-Agile is a software development approach that focuses on teamwork, customer feedback, continuous improvement, and delivering software in small steps.
-
-Unlike traditional development methods, Agile allows teams to respond to changing requirements throughout a project.
-
-Key Agile Principles
-
-1. Individuals and interactions over processes and tools.
-2. Working software over comprehensive documentation.
-3. Customer collaboration over contract negotiation.
-4. Responding to change over following a plan.
-
-Common Agile Frameworks
-
-- Scrum: Organizes work into short periods called Sprints.
-- Kanban: Uses a visual board to track tasks.
-- SAFe: Helps large organizations apply Agile practices across multiple teams.
-
-Scrum Roles
-
-- Product Owner: Defines product goals and prioritizes requirements.
-- Scrum Master: Helps the team follow Scrum practices and removes obstacles.
-- Development Team: Designs, builds, and tests the product.
-
-Scrum Events
-
-- Sprint Planning: The team decides what work to complete during a Sprint.
-- Daily Scrum: A short meeting to discuss progress and obstacles.
-- Sprint Review: The team presents completed work.
-- Sprint Retrospective: The team discusses what went well and what should improve.
-
-2. Mock Agile Sprint
-
-2.1 Project Scenario
-
-Project Name: Simple E-commerce Website
-
-Project Goal: Develop a simple online shopping website where customers can create accounts, search for products, add products to a shopping cart, and place orders.
-
-Main Features
-
-1. User registration and login.
-2. Product listing and search.
-3. Shopping cart.
-4. Order placement and confirmation.
-
-2.2 User Stories
-
-A user story is a short description of a feature from the user's point of view.
-
-The common format is:
-
-"As a [user], I want [goal], so that [benefit]."
-
-Seven User Stories
-
-1. As a customer, I want to create an account, so that I can use the online store.
-2. As a customer, I want to log in, so that I can access my account.
-3. As a customer, I want to view available products, so that I can choose what to buy.
-4. As a customer, I want to search for products by name, so that I can find items quickly.
-5. As a customer, I want to view product details, so that I can make informed decisions.
-6. As a customer, I want to add products to my shopping cart, so that I can review my selections.
-7. As a customer, I want to place an order, so that I can purchase the selected products.
-
-2.3 Sprint Planning
-
-Sprint Planning is the process of selecting and organizing tasks that the team plans to complete during a Sprint.
-
-A. Backlog Prioritization
-
-Priority| User Story
-High| Create an account
-High| Log in
-High| View products
-Medium| Search products
-Medium| View product details
-High| Add products to cart
-High| Place an order
-
-B. Task Breakdown and Time Estimation
-
-Task| Estimated Time
-Design registration page| 2 hours
-Create login page| 2 hours
-Prepare product listing| 3 hours
-Add product search| 2 hours
-Design product details page| 2 hours
-Implement shopping cart layout| 3 hours
-Prepare order confirmation page| 2 hours
-
-These are planning estimates, not measured completion times.
-
-C. Task Assignment
-
-Task| Assigned Role
-Registration page| Developer 1
-Login page| Developer 2
-Product listing| Developer 3
-Product search| Developer 1
-Product details| Developer 2
-Shopping cart| Developer 3
-Order confirmation| Developer 1 and Developer 2
-
-The team should replace these role labels with the actual names of its members.
-
-D. Trello Board Setup
-
-The project board contains four columns:
-
-1. Backlog: All identified tasks waiting to be selected.
-2. To Do: Tasks selected for the current Sprint.
-3. In Progress: Tasks currently being worked on.
-4. Done: Tasks that have been completed and checked.
-
-Task cards are moved from one column to another as the work progresses.
-
-3. Sprint Review and Retrospective
-
-3.1 Sprint Review
-
-During the Sprint Review, the team presents its work and discusses progress.
-
-The presentation includes:
-
-- The project goal and main features.
-- The seven user stories and their priorities.
-- The task breakdown and estimated time.
-- The Trello board showing the task status.
-- Challenges encountered during planning.
-
-3.2 Sprint Retrospective
-
-The Sprint Retrospective helps the team improve its future work.
-
-What went well?
-
-- The team identified the main project requirements.
-- User stories helped explain customer needs.
-- Tasks were organized by priority.
-
-What could be improved?
-
-- Some tasks may need more accurate time estimates.
-- Communication between team members could improve.
-- Tasks should be reviewed regularly.
-
-Action Items for the Next Sprint
-
-1. Improve communication among team members.
-2. Review task progress regularly.
-3. Update priorities when requirements change.
-4. Test completed features before marking them Done.
-
-Conclusion
-
-
-Agile helps software development teams organize their work, communicate effectively, and respond to changing requirements. Through this mock E-commerce Sprint, the team practiced writing user stories, prioritizing requirements, estimating tasks, assigning responsibilities, and tracking progress using a Kanban-style board.
-
-Sprint Review
-
-During the Sprint Review, the team checks the progress of the e-commerce website project.
-
-- The team reviews completed tasks.
-- The team demonstrates the completed features.
-- The team collects feedback.
-- The team identifies tasks that still need improvement.
-
-Sprint Retrospective
-
-The team discusses how to improve its work in the next Sprint.
-
-What went well?
-
-- Tasks were organized clearly.
-- Team members understood their responsibilities.
-
-What could be improved?
-
-- Some tasks may take longer than expected.
-- Communication between team members could improve.
-
-Action items:
-
-- Communicate regularly.
-- Update the Trello board.
-- Complete and test tasks before moving them to Done.
-
-Conclusion
-
-Agile methodology helps the team organize work, collaborate, receive feedback, and improve the e-commerce website step by step.
-
-Trello Board
-
-The team used Trello to organize and track the tasks of the e-commerce project.
-
-Trello Board Link: [https://trello.com/b/1vNC1UeI/e-commerce-agile-sprint]
+This individual lab work helped me understand Git and GitHub, software engineering tools, UML diagrams, SDLC, code quality tools, and Agile project planning. It also helped me practice organizing software development tasks and tracking progress using Trello.
+
+References
+
+- S.E.C Lab and Manuals.
+- Git Documentation: https://git-scm.com/doc
+- GitHub Documentation: https://docs.github.com/
+- ESLint Documentation: https://eslint.org/
+- Agile Manifesto: https://agilemanifesto.org/
+- Trello: https://trello.com/
