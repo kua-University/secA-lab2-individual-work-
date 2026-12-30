@@ -17,7 +17,7 @@ for the Introduction to Software Engineering and Computing course.
 - Practice Agile planning and user stories.
 
 ## Student Information
-Name: [Alexander Tesfaye]
+Name: Alexander Tesfaye Ayele
 Course: Introduction to Software Engineering and Computing
 ## My Learning Progress
 I am beginning my practical work with GitHub.
