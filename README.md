@@ -18,6 +18,7 @@ for the Introduction to Software Engineering and Computing course.
 
 ## Student Information
 Name: Alexander Tesfaye Ayele
+
 Course: Introduction to Software Engineering and Computing
 ## My Learning Progress
 I am beginning my practical work with GitHub.
@@ -46,6 +47,7 @@ A linter is a tool that analyzes source code to identify possible errors, bugs, 
 Examples of linters:
 
 Linter| Programming Language
+
 ESLint| JavaScript
 Pylint| Python
 Checkstyle| Java
