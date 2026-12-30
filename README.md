@@ -250,6 +250,39 @@ Conclusion
 
 Agile helps software development teams organize their work, communicate effectively, and respond to changing requirements. Through this mock E-commerce Sprint, the team practiced writing user stories, prioritizing requirements, estimating tasks, assigning responsibilities, and tracking progress using a Kanban-style board.
 
+Sprint Review
+
+During the Sprint Review, the team checks the progress of the e-commerce website project.
+
+- The team reviews completed tasks.
+- The team demonstrates the completed features.
+- The team collects feedback.
+- The team identifies tasks that still need improvement.
+
+Sprint Retrospective
+
+The team discusses how to improve its work in the next Sprint.
+
+What went well?
+
+- Tasks were organized clearly.
+- Team members understood their responsibilities.
+
+What could be improved?
+
+- Some tasks may take longer than expected.
+- Communication between team members could improve.
+
+Action items:
+
+- Communicate regularly.
+- Update the Trello board.
+- Complete and test tasks before moving them to Done.
+
+Conclusion
+
+Agile methodology helps the team organize work, collaborate, receive feedback, and improve the e-commerce website step by step.
+
 Trello Board
 
 The team used Trello to organize and track the tasks of the e-commerce project.
