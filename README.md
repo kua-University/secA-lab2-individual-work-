@@ -1,2 +1,21 @@
-# secA-lab2-individual-work-
-Individual lab work for Introduction to Software Engineering 
+# Introduction to Software Engineering and Computing Lab
+
+## About This Repository
+This repository contains my individual lab exercises
+for the Introduction to Software Engineering and Computing course.
+
+## Lab Sections
+1. Version Control Systems – Git and GitHub
+2. Software Engineering Tools and SDLC
+3. Agile Methodology
+
+## Objectives
+- Understand version control using Git.
+- Practice repository management and collaboration.
+- Create basic UML diagrams.
+- Understand code editors and linters.
+- Practice Agile planning and user stories.
+
+## Student Information
+Name: [Alexander Tesfaye]
+Course: Introduction to Software Engineering and Computing
