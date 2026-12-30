@@ -19,3 +19,6 @@ for the Introduction to Software Engineering and Computing course.
 ## Student Information
 Name: [Alexander Tesfaye]
 Course: Introduction to Software Engineering and Computing
+## My Learning Progress
+I am beginning my practical work with GitHub.
+I will document my progress as I complete each lab section.
